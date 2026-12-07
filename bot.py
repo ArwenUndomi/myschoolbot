@@ -10,7 +10,8 @@ from datetime import datetime, timedelta
 # НАСТРОЙКИ
 # ============================================================
 
-BOT_TOKEN = "8708843409:AAHmli1QhCVfESy-MSgvi1sDGYl-rvm7rcM"
+import os
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(BOT_TOKEN)
 
 SUBJECTS = [
